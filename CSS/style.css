@@ -1,0 +1,146 @@
+/* ==========================================================
+   Portfolio d'Arthur Harang - feuille de style commune
+   ========================================================== */
+
+/* 2. Remise à zéro */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 3. La charte, en un seul endroit */
+:root {
+    --bleu: #1B7EBE;
+    --bleu-fonce: #135B8B;
+    --encre: #16233A;
+    --fond: #F4F8FC;
+}
+
+/* 4. Base du site */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--encre);
+    background-color: var(--fond);
+}
+
+h1, h2 {
+    color: var(--bleu);
+}
+
+h2 {
+    margin-bottom: 12px;
+}
+
+p, ul, table, form {
+    margin-bottom: 12px;
+}
+
+/* 5. En-tête et menu */
+header {
+    background-color: var(--bleu);
+    padding: 20px;
+}
+
+header h1 {
+    color: #FFFFFF;
+    margin-bottom: 12px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav ul {
+    list-style: none;
+    margin-bottom: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+/* Contenu */
+main {
+    padding: 24px 20px;
+}
+
+main section {
+    margin-bottom: 24px;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
+main ul {
+    padding-left: 24px;
+}
+
+/* 6. Cartes projets */
+.projet {
+    border: 2px solid #D5E3F0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #FFFFFF;
+}
+
+.projet h3 {
+    margin-top: 0;
+}
+
+/* Tableau */
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #D5E3F0;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--bleu);
+    color: #FFFFFF;
+}
+
+/* Formulaire */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    padding: 6px;
+    font-size: 16px;
+}
+
+textarea {
+    width: 100%;
+    max-width: 400px;
+    height: 120px;
+}
+
+/* 7. Bouton */
+button {
+    background-color: var(--bleu);
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--bleu-fonce);
+}

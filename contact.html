@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Arthur Harang</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Arthur Harang</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html">Mes projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="formulaire-contact">
+            <h2>Contactez-moi</h2>
+
+            <form action="#" method="get">
+                <p>
+                    <label for="nom">Votre nom</label><br>
+                    <input type="text" id="nom" name="nom" required>
+                </p>
+
+                <p>
+                    <label for="email">Votre email</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="sujet">Sujet</label><br>
+                    <select id="sujet" name="sujet">
+                        <option value="">Choisir…</option>
+                        <option value="stage">Proposition de stage</option>
+                        <option value="projet">Question sur un projet</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="message">Message</label><br>
+                    <textarea id="message" name="message" required></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="ok" name="ok">
+                    <label for="ok">J'accepte d'être recontacté</label>
+                </p>
+
+                <p>
+                    Moyen de contact préféré :
+                    <input type="radio" id="mail" name="canal" value="mail">
+                    <label for="mail">Par email</label>
+                    <input type="radio" id="tel" name="canal" value="tel">
+                    <label for="tel">Par téléphone</label>
+                </p>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Arthur Harang</p>
+    </footer>
+
+</body>
+</html>
